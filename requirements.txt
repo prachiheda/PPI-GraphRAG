@@ -1,0 +1,16 @@
+# ─── GraphRAG helper (latest published) ─────────────────────────────
+neo4j-graphrag==1.9.0          # ships Text2CypherRetriever
+
+# ─── Matching LangChain stack (0.3-series) ──────────────────────────
+langchain==0.3.27
+langchain-community==0.3.27
+langchain-openai==0.2.6        # compatible with langchain-core 0.3+
+
+# ─── OpenAI client (≥1.54 required by langchain-openai 0.2+) ───────
+openai==1.56.0                 # latest 1.x; no proxies arg needed
+
+# ─── Neo4j driver ──────────────────────────────────────────────────
+neo4j==5.17.0
+
+# ─── Misc ───────────────────────────────────────────────────────────
+python-dotenv==1.0.1
